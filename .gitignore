@@ -1,0 +1,7 @@
+# Keep local tooling and packaged game content out of Git.
+/dist/
+/build/
+/MEMORY.md
+*.pak
+*.uasset
+*.uexp
